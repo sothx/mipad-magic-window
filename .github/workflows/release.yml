@@ -24,9 +24,24 @@ jobs:
           node-version: ${{ matrix.node-version }}
 
       - name: Load environment
-        uses: GuillaumeFalourd/convert-json-to-env@v1
-        with:
-          json_file: ./config/module.config.json
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('./config/module.config.json', 'utf8'));
+          const lines = [];
+          for (const [key, value] of Object.entries(data)) {
+            if (value === null || typeof value === 'object') continue;
+            const name = key.toUpperCase();
+            const text = String(value).replace(/\r\n/g, '\n');
+            if (text.includes('\n')) {
+              const delimiter = `EOF_${name}`;
+              lines.push(`${name}<<${delimiter}`, text, delimiter);
+            } else {
+              lines.push(`${name}=${text}`);
+            }
+          }
+          fs.appendFileSync(process.env.GITHUB_ENV, lines.join('\n') + '\n');
+          NODE
 
       - name: 生成版本代码
         run: |
