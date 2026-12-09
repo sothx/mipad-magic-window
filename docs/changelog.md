@@ -6,9 +6,8 @@
 
 本次更新内容：
 
-- 由于TapTap最新版已适配平板，调整适配规则为强制横屏
-- 调整酷狗免费版的适配规则为强制横屏
-- 新增集换社Pro的强制横屏适配规则
+- 新增 Hyper OS 4 无极小窗LSPosed模块，仅适用于平板设备，可以通过移动云盘下载，需要搭配最新版完美横屏使用：
+  链接: [https://yun.139.com/shareweb/#/w/i/2zwSgz9NZ73p6](https://yun.139.com/shareweb/#/w/i/2zwSgz9NZ73p6)
 
 近期更新内容：
 
