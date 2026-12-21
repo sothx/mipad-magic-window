@@ -6,6 +6,8 @@
 
 本次更新内容：
 
+- 修复即使安装了3.0版本的LSPosed模块，仍然提示版本过低的BUG
+
 - 修复部分性能较弱的机型（如小米平板6S Pro）在Hyper OS 4遇到模块日志堆积的情况下可能影响系统桌面性能的问题，请重新下载并安装新版本LSPosed模块——FixHyperMagicWindowCloudConfig.apk
 
 近期更新内容：

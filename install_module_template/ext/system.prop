@@ -3,3 +3,5 @@
 # ro.sf.lcd_density=320
 # 开启应用布局优化
 persist.miui.auto_ui_enable=true
+ro.config.sothx_project_treble_support_hyper_magic_window_cloud_config_fix=false
+ro.config.sothx_project_treble_hyper_magic_window_cloud_config_fix_version=
