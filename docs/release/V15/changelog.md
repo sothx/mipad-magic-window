@@ -6,11 +6,12 @@
 
 本次更新内容：
 
-- 修复即使安装了3.0版本的LSPosed模块，仍然提示版本过低的BUG
-
-- 修复部分性能较弱的机型（如小米平板6S Pro）在Hyper OS 4遇到模块日志堆积的情况下可能影响系统桌面性能的问题，请重新下载并安装新版本LSPosed模块——FixHyperMagicWindowCloudConfig.apk
+- 修复 大众点评打开闪退的问题
+- 调整 网易大神/网易大神极速版的适配规则为强制横屏
 
 近期更新内容：
+
+- 修复部分性能较弱的机型（如小米平板6S Pro）在Hyper OS 4遇到模块日志堆积的情况下可能影响系统桌面性能的问题，请重新下载并安装新版本LSPosed模块——FixHyperMagicWindowCloudConfig.apk
 
 - 新增 Hyper OS 4 无极小窗LSPosed模块，仅适用于平板设备，可以通过移动云盘下载，需要搭配最新版完美横屏使用：
   链接: [https://yun.139.com/shareweb/#/w/i/2zwSgz9NZ73p6](https://yun.139.com/shareweb/#/w/i/2zwSgz9NZ73p6)
